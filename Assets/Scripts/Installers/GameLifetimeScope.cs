@@ -8,7 +8,6 @@ using VContainer.Unity;
 /// - CoreInstaller・PuzzleInstaller・BattleInstaller・RankingInstallerに
 ///   責務を分割して登録する
 /// - 「どこに何が登録されているか」を一目でわかるようにした
-/// - VContainer標準のIInstallerを使い、RegisterInstallerで登録する
 /// </summary>
 public class GameLifetimeScope : LifetimeScope
 {
