@@ -27,7 +27,7 @@
 - **Jev連携：** 既存の自動プレイ機能の操作方法を同じ画面に集約。
 - **既存機能の維持：** ゲーム内のUIや処理を変更せず、EditorWindow側で実装。
 
-![ゲーム開発支援ツール](<img width="696" height="882" alt="スクリーンショット 2026-12-04 002744" src="https://github.com/user-attachments/assets/aaaf70f2-e050-4663-85a8-7cb14c3e5e78" />)
+![ゲーム開発支援ツール](docs/images/game-development-support.png)
 ---
 
 ## 🎮 ゲーム概要
